@@ -1,25 +1,58 @@
 {
   "expo": {
-    "name": "_scaffold",
-    "slug": "_scaffold",
+    "name": "Roku Remote",
+    "slug": "roku-remote",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": false,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": false,
+      "bundleIdentifier": "com.tvremote.rokuremote",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "Roku Remote finds and controls your Roku TV on your Wi-Fi network.",
+        "NSAppTransportSecurity": {
+          "NSAllowsLocalNetworking": true
+        },
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
+      "package": "com.tvremote.rokuremote",
+      "usesCleartextTraffic": true,
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "backgroundColor": "#531A82",
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "monochromeImage": "./assets/adaptive-icon.png"
       },
       "predictiveBackGestureEnabled": false
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f32910f4-e776-40a3-a32f-1860778c3bfd"
+      },
+      "sentryDsn": "https://c582ac4b175f85d9820a868a75b4f374@o4511543069573120.ingest.us.sentry.io/4511543106600960"
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/f32910f4-e776-40a3-a32f-1860778c3bfd",
+      "enabled": false
+    },
+    "plugins": [
+      [
+        "@sentry/react-native",
+        {
+          "organization": "self-employed-jg",
+          "project": "react-native"
+        }
+      ],
+      "expo-font"
+    ]
   }
 }
